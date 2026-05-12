@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Encuesta de Satisfacción - BuenSabor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="survey-form">
+            <h1>Encuesta de Satisfacción</h1>
+            <p class="subtitle">Cadena de restaurantes BuenSabor</p>
+
+            <!-- Nombre del cliente -->
+            <div class="form-group">
+                <label for="client-name">Nombre del cliente</label>
+                <input type="text" id="client-name" placeholder="Ej: Victor leiva">
+            </div>
+
+            <!-- Sucursal visitada -->
+            <div class="form-group">
+                <label for="branch">Sucursal visitada</label>
+                <input type="text" id="branch" placeholder="Ej: BuenSabor Providencia">
+            </div>
+
+            <!-- Encabezado de tabla -->
+            <div class="table-header">
+                <span class="col-aspect">ASPECTO EVALUADO</span>
+                <span class="col-rating">CALIF. (1-5⭐)</span>
+                <span class="col-weight">PESO (%)</span>
+            </div>
+
+            <!-- 5 Filas de aspectos -->
+            <div class="aspect-row">
+                <input type="text" class="aspect-name" placeholder="Aspecto 1">
+                <input type="number" class="rating" min="1" max="5" placeholder="1-5">
+                <input type="number" class="weight" min="0" max="100" placeholder="%">
+            </div>
+
+            <div class="aspect-row">
+                <input type="text" class="aspect-name" placeholder="Aspecto 2">
+                <input type="number" class="rating" min="1" max="5" placeholder="1-5">
+                <input type="number" class="weight" min="0" max="100" placeholder="%">
+            </div>
+
+            <div class="aspect-row">
+                <input type="text" class="aspect-name" placeholder="Aspecto 3">
+                <input type="number" class="rating" min="1" max="5" placeholder="1-5">
+                <input type="number" class="weight" min="0" max="100" placeholder="%">
+            </div>
+
+            <div class="aspect-row">
+                <input type="text" class="aspect-name" placeholder="Aspecto 4">
+                <input type="number" class="rating" min="1" max="5" placeholder="1-5">
+                <input type="number" class="weight" min="0" max="100" placeholder="%">
+            </div>
+
+            <div class="aspect-row">
+                <input type="text" class="aspect-name" placeholder="Aspecto 5">
+                <input type="number" class="rating" min="1" max="5" placeholder="1-5">
+                <input type="number" class="weight" min="0" max="100" placeholder="%">
+            </div>
+
+            <!-- Suma actual de pesos -->
+            <div class="weight-sum">
+                Suma actual de pesos: <span id="weight-total">0</span>%
+            </div>
+
+            <!-- Botón calcular -->
+            <button type="button" id="btn-calculate">Calcular satisfacción</button>
+
+            <!-- Área de errores -->
+            <div id="error-container" class="error-box" style="display: none;"></div>
+
+            <!-- Área de resultado -->
+            <div id="result-area" class="result-box" style="display: none;"></div>
+
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
